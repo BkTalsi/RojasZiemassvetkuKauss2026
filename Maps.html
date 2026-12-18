@@ -23,10 +23,19 @@
             flex-wrap: wrap;
         }
 
-        .location-box {
+        /* .location-box {
             flex: 1;
             min-width: 300px;
             max-width: 520px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        } */
+        .location-box {
+            width: 100%;
+            max-width: 750px;
             background: white;
             border-radius: 10px;
             padding: 15px;
@@ -98,7 +107,7 @@
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link" href="index.html">Schedule</a></li>
                     <li class="nav-item"><a class="nav-link" href="Tabulas.html">Standings</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Maps.html">Adress</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Maps.html">Address</a></li>
                 </ul>
             </div>
         </div>
@@ -113,7 +122,7 @@
         <div class="location-container">
 
             <!-- Google Maps -->
-            <div class="location-box">
+            <!-- <div class="location-box">
                 <div class="location-title">Zvejnieku iela 7, Roja</div>
 
                 <iframe
@@ -130,7 +139,36 @@
                    rel="noopener noreferrer">
                     Atvērt Google Maps un saņemt norādes
                 </a>
+            </div> -->
+
+            <div class="location-container">
+                <div class="location-box">
+                    <div class="location-title">Zvejnieku iela 7, Roja</div>
+            
+                    <a class="directions-link"
+                       href="https://www.google.com/maps/dir/?api=1&destination=57.501403,22.806513"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Atvērt Google Maps un saņemt norādes
+                    </a>
+            
+                    <!-- Photo -->
+                    <img
+                        class="location-photo"
+                        src="https://raw.githubusercontent.com/BkTalsi/Cemodans/main/Rojas_vdsk.png"
+                        alt="Spēļu norises vieta">
+            
+                    <!-- Google Maps -->
+                    <iframe
+                        class="location-map"
+                        src="https://www.google.com/maps?q=57.501403,22.806513&z=16&output=embed"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
             </div>
+
 
 
             <!-- Photo -->
