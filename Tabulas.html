@@ -26,8 +26,7 @@
                 const rows = data.table.rows;
                 const results = {};
                 const teamPoints = {};
-                const vietaValues = rows.map(row => row.c[18]?.v || "");
-                const vietaValues = vietaValues.slice(0, 5);
+                const vietaValues = rows.slice(0, 5).map(row => row.c[18]?.v || "");
 
                 teams.forEach((team, index) => {
                     results[team] = { Vieta: vietaValues[index] };
@@ -42,7 +41,7 @@
                     let scoreB = row.c[5]?.v;
                     let zeroIndic = row.c[10] ? String(row.c[10]?.v).trim() : "";
 
-                    if (teamA && teamB && group) {
+                    if (teamA && teamB) {
                         let pointsA = 0;
                         let pointsB = 0;
 
