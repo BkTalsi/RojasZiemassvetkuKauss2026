@@ -142,9 +142,9 @@
         return extractTimeFromDate(cell.v);
       }
 
-      // If this is column H (original index 5) — make it linkable to column L (original index 6)
-      if (originalColIndex === 5) {
-        const urlCell = rowObj.c[6];
+      // If this is column H (original index 4) — make it linkable to column L (original index 5)
+      if (originalColIndex === 4) {
+        const urlCell = rowObj.c[5];
         if (urlCell && urlCell.v) {
           // Escape cell.v for HTML — naive approach (works for your content)
           const text = cell.v;
