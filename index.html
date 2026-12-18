@@ -166,13 +166,13 @@
           return;
         }
 
-        // Original columns (in the order we requested): B(0),C(1),D(2),E(3),H(4),I(5),M(6)
-        // We will DISPLAY columns C,D,E,H,I -> original indices [1,2,3,4,5]
-        const displayColIndices = [1,2,3,4,5,"youtube"];
+        // Original columns (in the order we requested): B(0),C(1),D(2),G(3),H(4),L(5),M(6); vecie=>  B(0),C(1),D(2),E(3),H(4),I(5),M(6)
+        // We will DISPLAY columns C(1),D(2),G(3),H(4) -> original indices [1,2,3,4] (vecie C,D,E,H,I -> original indices [1,2,3,4,5])
+        const displayColIndices = [1,2,3,4,"youtube"];
 
         // Build displayed headers (exclude date (0) and url column (6))
         const headersDisplayed = data.table.cols
-          .filter((_, idx) => idx !== 0 && idx !== 6 && idx !== 7)
+          .filter((_, idx) => idx !== 0 && idx !== 5 && idx !== 6)
           .map(col => col.label || "");
         headersDisplayed.push("Video");
 
@@ -201,10 +201,10 @@
           rows.forEach(({ rowObj, rowIndex }) => {
 
             html += `<tr>`;
-            // Render only the displayed columns (C,D,E,H,I)
+            // Render only the displayed columns C(1),D(2),G(3),H(4) (old: C,D,E,H,I)
             displayColIndices.forEach(origIdx => {
               if (origIdx === "youtube") {
-                const ytCell = rowObj.c[7]; // column N
+                const ytCell = rowObj.c[6]; // column N
                 const link = ytCell && ytCell.v ? String(ytCell.v).trim() : "";
               
                 if (link) {
