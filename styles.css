@@ -1,0 +1,218 @@
+.diagonal-cell {
+    background-color: #027669 !important; /* Set background color */
+    text-align: center; /* Center the image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0; /* Remove extra space */
+    border: none;
+}
+.image-cell {
+    background-image: url('https://raw.githubusercontent.com/xxonara/Basket/main/bk%20talsi.jpg');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50px;
+}
+
+.diagonal-cell img {
+    max-width: 100%; /* Allow image to take full width of cell */
+    max-height: 100%; /* Allow image to take full height of cell */
+    object-fit: contain; /* Ensures the image scales properly without distortion */
+}
+.custom-header {
+    background-color: #027669 !important;
+    color: white !important;
+}
+
+.table thead .custom-header {
+    background-color: #027669 !important;
+    color: white !important;
+}
+
+.thead thead tr th {
+    background-color: #027669 !important;
+    color: white !important;
+}
+/* ----- Tables - Make All Columns Equal Width ----- */
+.table {
+    width: 100%;
+    table-layout: fixed; /* Ensures all columns are the same width */
+    border-collapse: collapse;
+}
+
+/* ----- Make Table Rows Shorter ----- */
+.table th, .table td {
+    padding: 5px; /* Reduce padding for a more compact table */
+    text-align: center;
+    border: 1px solid #ddd;
+    width: 15%; /* Ensures equal column width */
+    font-size: 14px; /* Adjust text size for better fit */
+    min-height: 50px;
+    height: auto; /* Reduce row height */
+    overflow: hidden;
+    white-space: normal; /* Allows text to wrap */
+    word-wrap: break-word; /* Ensures long words break properly */
+    overflow-wrap: break-word; /* Ensures text breaks within the cell */
+}
+
+
+/* ----- Responsive Adjustments ----- */
+@media (max-width: 768px) {
+    .table th, .table td {
+        font-size: 12px; /* Smaller text for smaller screens */
+        padding: 3px;
+        min-height: 25px;
+        min-width: 100px;
+    }
+}
+
+.navbar-nav .nav-item {
+    margin-right: 30px; /* Add space between navigation items */
+}
+
+.custom-footer {
+    background-color: #027669 !important; /* Teal */
+    color: white !important;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+.custom-navbar {
+    background-color: #027669 !important; /* Ensure it applies */
+    color: white !important;
+    padding-top: 1px !important;
+}
+
+.custom-navbar .navbar-brand{
+    color: white !important;
+    opacity: 1 !important; /* Ensure full opacity */
+    margin-right: 30px !important;
+    font-family: 'Georgia', serif; /* Different font for the brand */
+}
+
+.custom-navbar .navbar-nav .nav-item .nav-link {
+    color: #E4312A !important; /* Color for all nav links #ff8c00*/
+    font-weight: bold;
+    font-family: 'Arial', sans-serif; /* Default font */
+}
+.custom-navbar .navbar-nav .nav-item .nav-link:hover {
+    color: #f8f9fa !important; /* Hover state color */
+    font-weight: bold;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding-bottom: 80px; /* Prevent footer overlap */
+}
+.map-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px; /* Keeps maps from being too wide */
+    margin: auto;
+}
+.map-box {
+    width: 45%;
+    height: 400px;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 20px;
+}
+.map {
+    width: 100%;
+    flex-grow: 1; /* Ensures the map expands inside the box */
+    height: 250px; /* Smaller maps */
+    border-radius: 8px;
+}
+.map-header {
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.directions-link {
+    display: block;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #007bff;
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+    .map-box {
+        width: 100%;
+        grid-template-columns: 1fr; /* 1 column on small screens */
+    }
+}
+/* Bracket Layout */
+.brkt {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  position: relative;
+  padding: 10px;
+}
+
+.brkt-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Column 1: Initial Matchups */
+.brkt-column-1 {
+  justify-content: center;
+}
+
+/* Result bubble */
+.brkt-column-1 .pair, .brkt-column-2 .pair-semifinal {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 5px;
+}
+
+/* Column 2: Semifinals */
+.brkt-column-2 {
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+}
+
+.brkt-column-2 .pair-semifinal {
+  margin-bottom: 50px; /* Adjust spacing to align with the first column */
+}
+
+/* Column 3: Final Winner */
+.brkt-column-3 {
+  justify-content: center;
+  align-items: center;
+}
+
+/* Slot (team box) */
+.brkt .slot {
+  background: #f8f9fa;
+  border: 2px solid #027669;
+  border-radius: 8px;
+  padding: 4px 8px;
+  min-width: 140px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 13px;
+  position: relative;
+  margin: 5px 0;
+}
+
+/* Final winner slot styling */
+.final-winner-slot {
+  font-weight: bold;
+  color: #E4312A;
+}
+
