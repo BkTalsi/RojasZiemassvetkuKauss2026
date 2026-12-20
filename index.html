@@ -89,6 +89,59 @@
     color: #f8f9fa !important;
     font-weight: bold;
 }
+    /* ----- Sponsors Section ----- */
+.sponsors-section {
+  background-color: #f8f9fa;
+  border-top: 3px solid #027669;
+  padding: 25px 15px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.sponsors-title {
+  color: #027669;
+  font-family: 'Georgia', serif;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sponsors-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.sponsor-card {
+  background-color: #231f20;
+  border: 2px solid #027669;
+  border-radius: 8px;
+  height: 100px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sponsor-card img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 992px) {
+  .sponsors-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 576px) {
+  .sponsors-grid { grid-template-columns: repeat(2, 1fr); }
+  .sponsor-card { height: 85px; padding: 6px; }
+}
   </style>
 </head>
 <body class="bg-light">
@@ -112,9 +165,9 @@
 
   <!-- <div class="container mt-5">
     <h2 class="text-center">Schedule</h2>
-    <!-- Tables will be injected here -->
+    Tables will be injected here -->
     <div id="table-container" class="table-container"></div>
-  </div> -->
+  <!-- </div> -->
 
   <script>
     // Google Sheets info
@@ -256,8 +309,46 @@
     window.onload = fetchData;
     setInterval(fetchData, 10000);
   </script>
-</body>
+  <section class="sponsors-section">
+    <h2 class="sponsors-title">Sponsors / Atbalstītāji:</h2>
+    <div class="sponsors-grid">
+        <!-- Row 1 -->
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/bk-talsi.jpg" alt="BK Talsi">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/talsu-sporta-skola.png" alt="Talsu Novada Sporta Skola">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/paira-print.png" alt="Paira Print">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/talsu-novads.png" alt="Talsu Novads">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/lea-konsultacijas.png" alt="LEA Konsultācijas">
+        </div>
+
+        <!-- Row 2 -->
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/rauda-tipografija.png" alt="Rauda Tipogrāfija">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/sia-ajor.png" alt="SIA AJOR">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/joki.png" alt="Brīvdienu māja Joki">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/green-valley.png" alt="Green Valley vacation homes">
+        </div>
+        <div class="sponsor-card">
+            <img src="https://raw.githubusercontent.com/BkTalsi/RojasZiemassvetkuKauss2026/main/kipitis.png" alt="Ķipītis">
+        </div>
+    </div>
+</section>
 <footer class="custom-footer">
     <p>© Rojas Ziemassvētku kauss 2026. All Rights Reserved.</p>
 </footer>
+</body>
 </html>
