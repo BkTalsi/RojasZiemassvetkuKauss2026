@@ -174,7 +174,7 @@
     const sheetID = "1IkXUhEOewaOPj2CziU4hAafmgRPnaD3Zb-hIiydVbI8";
     const gid = "187862000";
     // We SELECT B (date) so we can group, and C,D,G,H,L,M (L contains URL).
-    const query = encodeURIComponent("select B,C,D,G,H,L");
+    const query = encodeURIComponent("select B,C,D,G,H,L,M");
     const apiURL = `https://docs.google.com/spreadsheets/d/${sheetID}/gviz/tq?tqx=out:json&gid=${gid}&tq=${query}`;
 
     // Extract JSON from Google response wrapper
@@ -229,11 +229,11 @@
 
         // Original columns (in the order we requested): B(0),C(1),D(2),G(3),H(4),L(5),M(6); vecie=>  B(0),C(1),D(2),E(3),H(4),I(5),M(6)
         // We will DISPLAY columns C(1),D(2),G(3),H(4) -> original indices [1,2,3,4] (vecie C,D,E,H,I -> original indices [1,2,3,4,5])
-        const displayColIndices = [1,2,3,4]; //,"youtube"
+        const displayColIndices = [1,2,3,4,"youtube"];
 
         // Build displayed headers (exclude date (0) and url column (6))
         const headersDisplayed = data.table.cols
-          .filter((_, idx) => idx !== 0 && idx !== 5)// && idx !== 6)
+          .filter((_, idx) => idx !== 0 && idx !== 5 && idx !== 6)
           .map(col => col.label || "");
         //headersDisplayed.push("Video");
 
