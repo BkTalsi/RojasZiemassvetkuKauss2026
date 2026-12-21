@@ -235,7 +235,7 @@
         const headersDisplayed = data.table.cols
           .filter((_, idx) => idx !== 0 && idx !== 5 && idx !== 6)
           .map(col => col.label || "");
-        //headersDisplayed.push("Video");
+        headersDisplayed.push("Video");
 
         // Group rows by date while preserving original order — use Map to keep insertion order
         const grouped = new Map();
